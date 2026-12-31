@@ -1,7 +1,7 @@
 # HPCSAM Assignment 1
- 
-**Lab Environment:** Ubuntu 24.04.4 LTS (`ahpc-client`: `192.168.110.133`, `ahpc-server`: `192.168.110.134`)
 
+**Lab Environment:** Ubuntu 24.04.4 LTS (`ahpc-client`: `192.168.110.133`, `ahpc-server`: `192.168.110.134`)
+**With new machine
 ---
 
 ## 1. SSH Passwordless Authentication Using ED25519 (PEM)
